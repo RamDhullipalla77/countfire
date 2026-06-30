@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# Node
+node_modules/
+dist/
+
+# Runtime / generated
+backend/uploads/
+backend/processed_pixels/
+
+# OS / editor
+.DS_Store
+*.log
